@@ -1,17 +1,26 @@
-# flutter_taxi_fare_app
+# flutter_taxi_fare_app 🛺
 
-A new Flutter project.
+Appication คำนวณค่ารถแท็กซี่ 
 
-## Getting Started
+คำนวณค่าโดยสารจาก **ระยะทาง**
 
-This project is a starting point for a Flutter application.
+และเวลารถติด **ต่อนาที**
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## ScreenShots 🎈🎠🎪
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<kbd>
+<img width="250" alt="localhost_63518_(iPhone 16) (2)" src="https://github.com/user-attachments/assets/32b45746-eec2-43e7-a737-a11c095b4704" />
+</kbd>
+<kbd>
+<img width="250" alt="localhost_63518_(iPhone 16)" src="https://github.com/user-attachments/assets/a3948b36-9168-426c-bee7-bbb0c7d6eeb7" />
+</kbd>
+
+<br></br>
+
+<kbd>
+<img width="250" alt="localhost_63518_(iPhone 16) (1)" src="https://github.com/user-attachments/assets/5669b0b8-dbd5-4695-91f1-42053e5a4812" />
+</kbd>
+<kbd>
+<img width="250" alt="localhost_63518_(iPhone 16) (3)" src="https://github.com/user-attachments/assets/ae133403-b6e9-438a-8d3b-d956a977bfa5" />
+</kbd>
